@@ -1,0 +1,4 @@
+gameTitle=GAME_TITLE
+screenWidth=800
+screenHeight=600
+frameRateLimit=60
